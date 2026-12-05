@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1095,
+  "structure": "umbrella",
+  "slug": "sydneytrees-107",
+  "project": "tree-services-sydney-budget-tips-13ec8699be4642d3b3912f4baa03a0",
+  "parent_t1_ref": "sydneytrees-153",
+  "node_role": "feeder",
+  "money_target": "sydneytrees.net.au",
+  "primary_kw": "tree services sydney budget tips",
+  "intended_url": "https://sitesau.github.io/sydneytrees-107/",
+  "tier": "T2",
+  "writeback_nonce": "5bc59ded910a425c",
+  "links": [
+    {
+      "target_url": "https://sites-e470-2.web.app/tree-services-sydney-faq-10086da68960198282168941b8e350d8e35f12/",
+      "anchor": "tree services sydney faq",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "exact"
+    }
+  ]
+}
